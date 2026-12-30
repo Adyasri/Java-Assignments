@@ -11,9 +11,8 @@ public class Factorial {
 		int fact=1;
 		for(int i=1;i<=n;i++) {
 			fact=fact*i;
+			System.out.println(fact);
 		}
-		System.out.println("Factorial of numbers is: "+fact);
-
+        sc.close();
 	}
-
 }
