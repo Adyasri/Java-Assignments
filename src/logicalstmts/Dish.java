@@ -22,6 +22,7 @@ public class Dish {
 	    	case 1 -> System.out.println("Final price of the dish is Rs 340");
 	    	case 2 -> System.out.println("Final price of the dish is Rs 450");
 	    	case 3 -> System.out.println("Final price of the dish is Rs 299");
+	    	default -> System.out.println("Invalid number");
 	        }
 	    }
 	        case 2 ->{
@@ -34,10 +35,11 @@ public class Dish {
 	        	System.out.println("Enter the dish:");
 	        	int nonveg=sc.nextInt();
 	        	switch(nonveg) {
-	        	case 1:System.out.println("Final Price of the dish is: Rs 300");
-	        	case 2:System.out.println("Final Price of the dish is: Rs 450");
-	        	case 3:System.out.println("Final Price of the dish is: Rs 380");
-	        	case 4:System.out.println("Final Price of the dish is: Rs 470");
+	        	case 1->System.out.println("Final Price of the dish is: Rs 300");
+	        	case 2->System.out.println("Final Price of the dish is: Rs 450");
+	        	case 3->System.out.println("Final Price of the dish is: Rs 380");
+	        	case 4->System.out.println("Final Price of the dish is: Rs 470");
+	        	default->System.out.println("Invalid number");
 	        }
 	    	
 	    }
